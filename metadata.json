@@ -1,0 +1,6 @@
+{
+  "name": "VERITAS 7 - Closed-Loop Analytical Scientific Instrument",
+  "description": "Empirical, deterministic, closed-loop analytical scientific instrument (V7-UC-SPEC-001) for physical, geological, and archaeological evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
